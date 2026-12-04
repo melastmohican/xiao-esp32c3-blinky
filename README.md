@@ -19,7 +19,7 @@ in the driver software, so these examples target the C3.
 - **Board:** Seeed Studio XIAO ESP32-C3 (`riscv32imc-unknown-none-elf`)
 - **Carrier:** ePaper Driver Board for XIAO, 24-pin FPC
 - **Displays verified:** Good Display GDEQ0426T82 (4.26" mono, 800x480, also 4-level grayscale and MacPaint demo),
-  GDEM0213B74 (2.13" mono, 122x250), ZJY122250-0213AJH-E5 (2.13" quad-colour, 122x250),
+  GDEM0213B74 and GDEY0213B74 (2.13" mono, 122x250), ZJY122250-0213AJH-E5 (2.13" quad-colour, 122x250),
   GDEM0154Z90 (1.54" tri-colour, 200x200), SE0352N14 (3.52" tri-colour),
   GDEY037T03 (3.7" mono), GDEY0266T90 (2.66" mono, 152x296, also 4-level grayscale),
   GDEY0266Z90 (2.66" tri-colour, 152x296), GDEM0154F51H (1.54" quad-colour, 200x200)
@@ -81,6 +81,8 @@ cargo run --release --example ssd1677_gdeq0426t82_gray4_epd   # 4.26" 4-level gr
 cargo run --release --example ssd1677_gdeq0426t82_macpaint    # 4.26" mono, MacPaint canvas and fast partial cursive animation
 cargo run --release --example ssd1680_gdem0213b74_epd         # 2.13" mono, banded partial refresh
 cargo run --release --example ssd1680_gdem0213b74_gray4_epd   # 2.13" 4-level grayscale, 122x250
+cargo run --release --example ssd1680_gdey0213b74_epd         # 2.13" mono, banded partial refresh (needs epdsi 0.10.4 or later)
+cargo run --release --example ssd1680_gdey0213b74_gray4_epd   # 2.13" 4-level grayscale, 122x250 (needs epdsi 0.10.4 or later)
 cargo run --release --example ssd1680_gdey0266t90_epd         # 2.66" mono, full + partial refresh
 cargo run --release --example ssd1680_gdey0266t90_gray4_epd   # 2.66" 4-level grayscale
 cargo run --release --example ssd1685_gdey0266t90h_epd        # 2.66" mono 184x360, SSD1685 (needs epdsi 0.8.0, verified on XIAO ESP32-C3; Phase 4 FastFull measured 1678 ms against 1191 ms for Full, so it is slower on this panel)
