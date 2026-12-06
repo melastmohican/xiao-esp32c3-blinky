@@ -93,6 +93,9 @@ cargo run --release --example ssd1680_gdey0266z90_tri_epd     # 2.66" tri-colour
 cargo run --release --example jd79661_zjy122250_epd           # 2.13" quad-colour; logs which panel it is (R70H), needs epdsi 0.8.1 or later
 cargo run --release --example jd79661_gdey029f52_epd           # 2.9" quad-colour GDEY029F52 (sticker 029SW-F52-B2): geometry page, then the usual logo page, two refreshes per run; needs epdsi 0.10.2 or later
 cargo run --release --example jd79667_gdey029f51h_epd           # 2.9" quad-colour GDEY029F51H, 168x384, JD79667 (sticker 029SW-F51H-B2, not F52): geometry page, then the usual logo page; needs epdsi 0.10.5 or later. The flex has rear contacts, which the Seeed driver board's dual-contact ZIF accepts
+cargo run --release --example uc8179_gdey075t7_epd             # 7.5" mono 800x480, UC8179, a SeekInk HINK-T075A04 module through the GDEY075T7 alias: ten labelled screens (full, fast, base map, partial, windowed partial with swapping logos); needs epdsi 0.10.6 or later, verified on XIAO ESP32-C3
+cargo run --release --example uc8179_gdey075t7_gray4_epd        # 7.5" 4-level grayscale on the chip's built-in waveform (Uc8179RefreshMode::Gray4), needs epdsi 0.10.6 or later, verified on XIAO ESP32-C3
+cargo run --release --example uc8179_gdey075t7_macpaint         # 7.5" MacPaint "hello" animation with windowed partial updates, 5 points per update (73 updates, about 850 ms each), needs epdsi 0.10.6 or later, verified on XIAO ESP32-C3
 cargo run --release --example jd79676_gdey0213f52_epd           # 2.13" quad-colour, JD79676A (F52 sticker, not F51); logs which panel it is (R70H); phase 2 uses `Jd7966xRefreshMode::Fast`, needs epdsi 0.8.1 or later
 cargo run --release --example ist7163_gdem037f51_epd          # 3.7" quad-colour, IST7163 (needs epdsi 0.7.1, verified on XIAO ESP32-C3)
 cargo run --release --example jd79660_gdem0154f51h_epd        # 1.54" quad-colour
